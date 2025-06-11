@@ -24,3 +24,4 @@ This Flutter app demonstrates a custom progress indicator using `TweenAnimationB
 ---
 
 This project was generated for an activity on TweenAnimationBuilder in Flutter.
+# mobile-in-class-activity
